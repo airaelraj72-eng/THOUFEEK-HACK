@@ -1,0 +1,86 @@
+:root {
+    --accent: #6366f1;
+    --bg-gray: #f3f4f6;
+    --card-white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg-gray);
+    color: #1f2937;
+}
+
+.navbar {
+    background: var(--accent);
+    padding: 1rem 2rem;
+    color: white;
+    font-weight: bold;
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.hero-section {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.stats-card {
+    background: var(--card-white);
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.progress-ring {
+    width: 200px;
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+#progress-bar {
+    height: 100%;
+    background: var(--accent);
+    width: 0%;
+    transition: 0.5s ease;
+    border-radius: 4px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.activity-item {
+    background: var(--card-white);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.activity-item h3 { margin: 0 0 5px 0; font-size: 1rem; }
+.activity-item p { margin: 0; font-size: 0.85rem; color: #6b7280; }
+
+.btn-complete {
+    margin-top: 10px;
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+[span_3](start_span)/* Mobile Responsive[span_3](end_span) */
+@media (max-width: 768px) {
+    .grid-layout { grid-template-columns: 1fr; }
+}

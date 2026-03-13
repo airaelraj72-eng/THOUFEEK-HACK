@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Activity Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <span class="logo">ActivityTracker</span>
+    </nav>
+
+    <div class="app-container">
+        <header class="hero-section">
+            <h1>Level-1: Student Tracker</h1>
+            [span_1](start_span)<p>Monitor your learning activities and completion status[span_1](end_span).</p>
+            <div class="stats-card">
+                <h2 id="stats-text">0 / 0 Completed</h2>
+                <div class="progress-ring">
+                    <div id="progress-bar"></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="grid-layout">
+            <div class="column">
+                <h2>Pending Activities</h2>
+                <div id="pending-tasks"></div>
+            </div>
+            <div class="column">
+                <h2>Completed</h2>
+                <div id="completed-tasks"></div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
